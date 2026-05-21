@@ -1,0 +1,13 @@
+{
+    "svnDecorator.enabled": true,
+    "svnDecorator.showModified": true,
+    "svnDecorator.showAdded": true,
+    "svnDecorator.showDeleted": true,
+    "svnDecorator.showConflicted": true,
+    "svnDecorator.showIgnored": false,
+    "svnDecorator.colors.modified": "#e2c08d",
+    "svnDecorator.colors.added": "#73c991",
+    "svnDecorator.colors.deleted": "#f48771",
+    "svnDecorator.colors.conflicted": "#fc6d26",
+    "svnDecorator.colors.ignored": "#8c8c8c"
+}

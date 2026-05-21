@@ -1,0 +1,11 @@
+node_modules/
+out/
+*.vsix
+**/*.map
+.nyc_output
+coverage
+**/*.log
+**/*.tmp
+**/*.swp
+**/~*
+.codebuddy/

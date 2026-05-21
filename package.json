@@ -1,0 +1,141 @@
+{
+  "name": "svn-file-decorator",
+  "displayName": "SVN文件装饰器",
+  "description": "在资源管理器中显示SVN文件状态装饰",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/svn-file-decorator.git"
+  },
+  "publisher": "your-publisher-name",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "SVN文件装饰器",
+      "properties": {
+        "svnDecorator.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "启用SVN文件装饰器"
+        },
+        "svnDecorator.showModified": {
+          "type": "boolean",
+          "default": true,
+          "description": "显示已修改文件的装饰"
+        },
+        "svnDecorator.showAdded": {
+          "type": "boolean",
+          "default": true,
+          "description": "显示新增文件的装饰"
+        },
+        "svnDecorator.showDeleted": {
+          "type": "boolean",
+          "default": true,
+          "description": "显示已删除文件的装饰"
+        },
+        "svnDecorator.showConflicted": {
+          "type": "boolean",
+          "default": true,
+          "description": "显示冲突文件的装饰"
+        },
+        "svnDecorator.showIgnored": {
+          "type": "boolean",
+          "default": false,
+          "description": "显示被忽略文件的装饰"
+        },
+        "svnDecorator.showUnversioned": {
+          "type": "boolean",
+          "default": true,
+          "description": "显示未版本控制文件的装饰"
+        },
+        "svnDecorator.autoRefresh": {
+          "type": "boolean",
+          "default": true,
+          "description": "启用自动定时刷新"
+        },
+        "svnDecorator.autoRefreshInterval": {
+          "type": "number",
+          "default": 120,
+          "minimum": 30,
+          "maximum": 600,
+          "description": "自动刷新间隔时间（秒），范围：30-600秒"
+        }
+      }
+    },
+    "colors": [
+      {
+        "id": "svnDecorator.modifiedResourceForeground",
+        "description": "SVN已修改文件徽章颜色",
+        "defaults": {
+          "dark": "#569cd6",
+          "light": "#0451a5",
+          "highContrast": "#569cd6"
+        }
+      },
+      {
+        "id": "svnDecorator.addedResourceForeground",
+        "description": "SVN新增文件徽章颜色",
+        "defaults": {
+          "dark": "#4ec9b0",
+          "light": "#098658",
+          "highContrast": "#4ec9b0"
+        }
+      },
+      {
+        "id": "svnDecorator.deletedResourceForeground",
+        "description": "SVN已删除文件徽章颜色",
+        "defaults": {
+          "dark": "#f44747",
+          "light": "#cd3131",
+          "highContrast": "#f44747"
+        }
+      },
+      {
+        "id": "svnDecorator.conflictedResourceForeground",
+        "description": "SVN冲突文件徽章颜色",
+        "defaults": {
+          "dark": "#ffcc02",
+          "light": "#bf8803",
+          "highContrast": "#ffcc02"
+        }
+      },
+      {
+        "id": "svnDecorator.ignoredResourceForeground",
+        "description": "SVN被忽略文件徽章颜色",
+        "defaults": {
+          "dark": "#6a737d",
+          "light": "#959da5",
+          "highContrast": "#6a737d"
+        }
+      },
+      {
+        "id": "svnDecorator.untrackedResourceForeground",
+        "description": "SVN未版本控制文件徽章颜色",
+        "defaults": {
+          "dark": "#f85149",
+          "light": "#d1242f",
+          "highContrast": "#f85149"
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  }
+}
